@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+    
+    <!-- ===== Header / Navbar ===== -->
+    <header>
+        <div class="logo">Nihari's Portfolio</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home" class="active"><i class="fa-solid fa-house" title="Home"></i></a></li>
+                <li><a href="#about"><i class="fa-solid fa-user" title="About"></i></a></li>
+                <li><a href="#skills"><i class="fa-solid fa-shield" title="Skills"></i></a></li>
+                <li><a href="#projects"><i class="fa-solid fa-laptop" title="Projects"></i></a></li>
+                <li><a href="#achievements"><i class="fa-solid fa-trophy" title="Achievements"></i></a></li>
+                <li><a href="#contact"><i class="fa-solid fa-comment" title="Contact"></i></a></li>
+            </ul>
+
+        </nav>
+    </header>
+    <canvas id="bg-animation"></canvas>
+    <!-- ===== Hero Section ===== -->
+    <section id="home" class="hero">
+        
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Hi, I'm <span>Satya Naga Bhavani Nihari Nandikam</span></h1>
+                <p>Computer Science Student | Enthusiastic Tech Explorer | Leader | Creative Frontend Developer |
+                    Efficient Java Programmer</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn">View My Work</a>
+                    <a href="Nihari_Nandikam_Resume.pdf" class="btn secondary">📄 My Resume</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="/Images/me1.png" alt=""/>
+            </div>
+        </div>
+    </section>
+    <!-- ===== About Section ===== -->
+    <section id="about" class="about">
+        <h2 class="section-title">About Me</h2>
+        <p>
+            Im a dedicated and adaptable Computer Science student with a strong passion for technology, innovation, and
+            continuous learning. I value problem-solving, teamwork, and creative thinking, and I approach challenges
+            with curiosity and determination.
+            <br>
+            <br>
+
+            My professional goal is to contribute to impactful software solutions that combine technical efficiency and
+            user-centric design, while continuously enhancing my expertise in software development and data-driven
+            problem-solving. I aim to grow in an environment that encourages learning, collaboration, and innovation.
+        </p>
+    </section>
+
+    <!-- ===== Skills Section ===== -->
+    <section id="skills" class="skills">
+        <h2>Skills</h2>
+        <div class="skill-grid">
+            <div class="skill-card">HTML</div>
+            <div class="skill-card">CSS</div>
+            <div class="skill-card">JavaScript</div>
+            <div class="skill-card">React</div>
+            <div class="skill-card">MySQL</div>
+            <div class="skill-card">Express.js</div>
+            <div class="skill-card">Java</div>
+            <div class="skill-card">Git & GitHub</div>
+            <div class="skill-card">LeaderShip</div>
+            <div class="skill-card">Event Management</div>
+            <div class="skill-card">Communication Skills</div>
+            <div class="skill-card">Time Management</div>
+        </div>
+    </section>
+
+    <!-- ===== Projects Section ===== -->
+    <section id="projects" class="projects">
+        <h2>Projects</h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <h3>Nihari's Portfolio</h3>
+                <p>A fully responsive personal portfolio website to showcase my projects, skills, and achievements. </p>
+                <p>Tech Stack - HTML, CSS, JavaScript, Font Awesome, and basic animations</p>
+                <a style="text-decoration: none; padding-right: 10px;" href="index.html">How it works?</a>
+                <a href="https://github.com/niharinandikam"><i class="fa-brands fa-github"></i></a>
+            </div>
+            <div class="project-card">
+                <h3>Vignan HelpDesk</h3>
+                <p>An AI ChatBot that answers the all questions about the campus based on the knowledge base given.</p>
+                <p>API - Gemini-flash-2.0</p>
+                <p>Tech stack - React, Express.js</p>
+                <a style="text-decoration: none; padding-right: 10px;" href="/How it works/campus_help_desk.html">How it works?</a>
+                <a href="https://github.com/niharinandikam"><i class="fa-brands fa-github"></i></a>
+            </div>
+            <div class="project-card">
+                <h3>Resume Highlighter & Analyzer</h3>
+                <p>User gives text, it assigns under specified sections. Also returns the percentage of resume that
+                    matches with job title and gives suggestions to improve.</p>
+                <a href="https://github.com/niharinandikam"><i class="fa-brands fa-github"></i></a>
+            </div>
+            <div class="project-card">
+                <h3>Timetable Scheduler</h3>
+                <p>A website that generates the timetables based on user-input. It has 2 dashboards professional and
+                    personal to align schedules.</p>
+                <a href="https://github.com/niharinandikam"><i class="fa-brands fa-github"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="achievements" class="achievements-section">
+        <h2 class="section-title"> Achievements</h2>
+
+        <div class="achievements-container">
+            <div class="achievement-card">
+                <h3>📝 Top 25 and Top 4%</h3>
+                <p>Ranked among the Top 25 students and within the Top 4% academically in the Computer Science and Engineering department with 8.57 CGPA.</p>
+                <span class="year"></span>
+            </div>
+            
+            <div class="achievement-card">
+                <h3>🏆ByteXL Coding Hackathon</h3>
+                <p>Secured 5th place in the Department-level hackathon for developing an AI-powered Resume Analyzer &
+                    Highlighter using Python and Flask.</p>
+                <span class="year">2025</span>
+            </div>
+
+            <div class="achievement-card">
+                <h3>💻 Internal Smart India Hackathon</h3>
+                <p>Represented our university in Smart India Hackathon (SIH) 2025, selected from 600+ participants and
+                    120+ competing teams. </p>
+                <span class="year">2025</span>
+            </div>
+
+            <div class="achievement-card">
+                <h3>🎤 Secretary of Team Literary</h3>
+                <p><i class="fa-solid fa-arrow-right"></i> Demonstrated consistent leadership growth in the Student
+                    Activity Council, advancing from Volunteer to Coordinator, and later serving as a Secretary.</p>
+                <p><i class="fa-solid fa-arrow-right"></i> Hosted and coordinated multiple college cultural and
+                    technical events, enhancing leadership, networking and communication skills.</p>
+                <span class="year">2023-2025</span>
+            </div>
+
+            
+        </div>
+    </section>
+
+
+    <!-- ===== Contact Section ===== -->
+    <section id="contact" class="contact">
+        <h2>Contact Me</h2>
+        <p>Let us collaborate! You can reach me through:</p>
+        <div class="social-icons">
+            <a href="mailto:niharinandikam@email.com"><i class="fa-solid fa-envelope"></i></a>
+            <a href="https://www.linkedin.com/in/satya-naga-bhavani-nihari-nandikam-598911341/"><i
+                    class="fa-brands fa-linkedin"></i></a>
+            <a href="https://github.com/niharinandikam"><i class="fa-brands fa-github"></i></a>
+        </div>
+    </section>
+
+    <footer>
+        <p>@2025 niharinandikam. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
